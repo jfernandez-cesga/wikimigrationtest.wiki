@@ -1,1 +1,0 @@
-Prueba de migración de una página de wiki de Gitlab a Github
