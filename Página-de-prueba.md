@@ -1,0 +1,1 @@
+Esta es una página de prueba de una wiki creada originalmente en Gitlab
